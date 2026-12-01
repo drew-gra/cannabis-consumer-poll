@@ -1,0 +1,35 @@
+{
+  "poll_info": {
+    "poll_id": "whats-the-number-one-reason-you-use-cannabis-2026-11-30",
+    "title": "NuggMD Poll: What's the #1 reason you use cannabis?",
+    "date_conducted": "November 26 - November 30, 2026",
+    "sample_size": 1013,
+    "methodology": "Digital questionnaire sent to opt-in list of verified cannabis consumers via NuggMD.com first-party data"
+  },
+  "questions": [
+    {
+      "question_id": "whats_the_number_one_reason_you_use_cannabis",
+      "question_text": "What's the #1 reason you use cannabis?",
+      "response_type": "multiple_choice",
+      "results": {
+        "Pain relief": 242,
+        "Better sleep": 29,
+        "Stress or anxiety relief": 49,
+        "Relaxation or winding down": 89,
+        "Focus or creativity": 8,
+	"Feeling high or euphoric": 46,
+	"Something else": 26
+      }
+    }
+  ],
+  "demographics": {
+    "population": "Representative sample of cannabis consumers in state-legal markets",
+    "sample_method": "Sourced from independent providers of verified consumer data and first-party data",
+    "verification": "Regular cannabis users. A strong majority of the sample reports daily or weekly cannabis use."
+  },
+  "notes": {
+    "margin_of_error": "±3.08%",
+    "confidence_level": "95%",
+    "z_score": "1.96"
+  }
+}
