@@ -1,0 +1,33 @@
+{
+  "poll_info": {
+    "poll_id": "which-cannabis-gift-would-you-most-want-this-year-2026-12-07",
+    "title": "NuggMD Poll: Which cannabis gift would you most want to get this year?",
+    "date_conducted": "December 3 - December 7, 2026",
+    "sample_size": 620,
+    "methodology": "Digital questionnaire sent to opt-in list of verified cannabis consumers via NuggMD.com first-party data"
+  },
+  "questions": [
+    {
+      "question_id": "which_cannabis_gift_would_you_most_want_to_get_this_year",
+      "question_text": "Which cannabis gift would you most want to get this year?",
+      "response_type": "multiple_choice",
+      "results": {
+        "Consumables (flower, edibles, concentrates, etc)": 267,
+        "A new vape, rig, or device": 124,
+        "Accessories (grinders, papers, storage, etc.)": 27,
+        "A dispensary gift card": 172,
+	"I’d rather not get cannabis as a gift": 30
+      }
+    }
+  ],
+  "demographics": {
+    "population": "Representative sample of cannabis consumers in state-legal markets",
+    "sample_method": "Sourced from independent providers of verified consumer data and first-party data",
+    "verification": "Regular cannabis users. A strong majority of the sample reports daily or weekly cannabis use."
+  },
+  "notes": {
+    "margin_of_error": "±3.94%",
+    "confidence_level": "95%",
+    "z_score": "1.96"
+  }
+}
