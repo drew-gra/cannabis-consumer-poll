@@ -1,0 +1,34 @@
+{
+  "poll_info": {
+    "poll_id": "has-cannabis-etiquette-ever-caused-friction-with-friends-or-family-2026-12-14",
+    "title": "NuggMD Poll: Has cannabis etiquette ever caused friction with friends or family?",
+    "date_conducted": "December 10 - December 14, 2026",
+    "sample_size": 408,
+    "methodology": "Digital questionnaire sent to opt-in list of verified cannabis consumers via NuggMD.com first-party data"
+  },
+  "questions": [
+    {
+      "question_id": "has_cannabis_etiquette_ever_caused_friction_with_friends_or_family",
+      "question_text": "Has cannabis etiquette ever caused friction with friends or family?",
+      "response_type": "multiple_choice",
+      "results": {
+        "Someone hogged or didn't chip in": 33,
+        "Lighting up without asking": 22,
+        "Showing up smelling like it": 51,
+        "Using around kids or non-consumers": 67,
+	"Someone overdid it at a gathering":15,
+	"Nope, we're all on the same page": 220
+      }
+    }
+  ],
+  "demographics": {
+    "population": "Representative sample of cannabis consumers in state-legal markets",
+    "sample_method": "Sourced from independent providers of verified consumer data and first-party data",
+    "verification": "Regular cannabis users. A strong majority of the sample reports daily or weekly cannabis use."
+  },
+  "notes": {
+    "margin_of_error": "±4.85%",
+    "confidence_level": "95%",
+    "z_score": "1.96"
+  }
+}

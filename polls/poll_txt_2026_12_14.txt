@@ -1,0 +1,50 @@
+NuggMD Cannabis Consumer Poll
+December 10, 2026 - December 14, 2026
+Sample: 408 respondents | Margin of error: ±4.85%
+
+
+═══════════════════════════════════════════════════════════════════
+
+
+QUESTION 1: Has cannabis etiquette ever caused friction with friends or family?
+(n=408)
+
+
+RESULTS:
+8% - Someone hogged or didn't chip in
+5% - Lighting up without asking
+13% - Showing up smelling like it
+16% - Using around kids or non-consumers
+4%  - Someone overdid it at a gathering
+54% - Nope, we're all on the same page
+
+
+═══════════════════════════════════════════════════════════════════
+
+
+METHODOLOGY:
+Digital questionnaire sent to verified, representative sample of cannabis consumers in state-legal markets. Targeted sampling from verified consumer database with multi-point validation including consumption verification, attention checks, and statistical outlier detection.
+
+
+SAMPLE DETAILS:
+- Population: Representative sample of cannabis consumers in state-legal markets
+- Survey Method: Digital questionnaire via secure online platform
+- Confidence Level: 95%
+- Z-score: 1.96
+
+
+CONTACT:
+Media inquiries: tyler.e@getnugg.com
+Full data and methodology: https://github.com/getnugg/cannabis-consumer-poll
+
+
+═══════════════════════════════════════════════════════════════════
+
+
+About NuggMD Cannabis Consumer Poll:
+The NuggMD Cannabis Consumer Poll surveys a validated, representative
+sample of 1.2+ million cannabis consumers in state-legal markets.
+
+
+Repository: https://github.com/getnugg/cannabis-consumer-poll
+Website: https://newsroom.nuggmd.com/
